@@ -54,12 +54,12 @@
   },
   "devDependencies": {
     "@comandeer/eslint-config": "0.18.0",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@typescript/native": "npm:typescript@7.0.2",
-    "ava": "8.2.0",
+    "ava": "8.5.0",
     "commitplease": "3.2.0",
     "cz-conventional-changelog": "3.3.0",
-    "eslint": "10.13.0",
+    "eslint": "10.16.0",
     "husky": "9.1.7",
     "publint": "0.3.25",
     "typescript": "npm:@typescript/typescript6@6.0.2"
